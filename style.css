@@ -740,3 +740,9 @@ h3 {
   display: block;
   opacity: 0.7;
 }
+
+.resume .func .work .role-description {
+  margin-top: 6px;
+  line-height: 1.45;
+  opacity: 0.82;
+}
