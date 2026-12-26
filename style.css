@@ -269,6 +269,53 @@ h3 {
   padding-bottom: 15px;
 }
 
+.resume .func .work ul li::before,
+.resume .func .work ul li::after,
+.resume .func .edu ul li::before,
+.resume .func .edu ul li::after {
+  content: "";
+  display: block;
+  position: absolute;
+}
+
+.resume .func .work ul li::before,
+.resume .func .edu ul li::before {
+  width: 7px;
+  height: 7px;
+  border: 3px solid #ffffff;
+  background: #ffb300;
+  border-radius: 50%;
+  left: 3px;
+  top: 2px;
+  z-index: 1;
+}
+
+.resume .func .work ul li::after,
+.resume .func .edu ul li::after {
+  width: 3px;
+  height: 100%;
+  background: #ffffff;
+  left: 5px;
+  top: 0;
+}
+
+.resume .func .work ul li:first-of-type::before,
+.resume .func .edu ul li:first-of-type::before {
+  width: 10px;
+  height: 10px;
+  left: 1px;
+}
+
+.resume .func .work ul li:last-of-type,
+.resume .func .edu ul li:last-of-type {
+  padding-bottom: 3px;
+}
+
+.resume .func .work ul li:last-of-type::after,
+.resume .func .edu ul li:last-of-type::after {
+  border-radius: 1.5px;
+}
+
 .resume .func .work ul li:hover::before,
 .resume .func .edu ul li:hover::before {
   -webkit-animation: circle 1.2s infinite;
@@ -349,16 +396,24 @@ h3 {
 }
 
 .resume .func .work {
-  width: 48%;
+  width: 100%;
   background: #23242b;
-  padding: 15px;
-  margin: 0 4% 15px 0;
+  padding: 15px 0;
+  margin: 0 0 15px;
 }
 
 .resume .func .edu {
+  width: 100%;
+  padding: 15px 0;
+}
+
+.resume .func .certifications {
   width: 48%;
+  float: left;
+  clear: none;
   background: #23242b;
   padding: 15px;
+  margin: 0 0 15px;
 }
 
 .resume .func .skills-prog {
@@ -424,6 +479,8 @@ h3 {
 
 .resume .func .skills-soft ul li {
   position: relative;
+  flex: 1 1 20%;
+  min-width: 0;
 }
 
 .resume .func .skills-soft ul li:hover svg .cbar {
@@ -437,7 +494,8 @@ h3 {
 }
 
 .resume .func .skills-soft ul li svg {
-  width: 95%;
+  width: 82%;
+  max-width: 115px;
   fill: transparent;
   transform: rotate(-90deg);
 }
@@ -460,6 +518,7 @@ h3 {
   width: 100%;
   top: 52%;
   transition-duration: 0.3s;
+  font-size: 0.75em;
 }
 
 .resume .func .skills-soft ul li span {
@@ -519,4 +578,165 @@ h3 {
   background: #23242b;
   margin: 15px 0 0;
   padding: 15px;
+}
+
+.resume .func .certifications ul {
+  margin-left: 15px;
+}
+
+.resume .func .certifications ul li {
+  position: relative;
+  margin-left: 15px;
+  padding-left: 25px;
+  padding-bottom: 15px;
+}
+
+.resume .func .certifications ul li:hover::before {
+  -webkit-animation: circle 1.2s infinite;
+          animation: circle 1.2s infinite;
+}
+
+.resume .func .certifications ul li:hover span {
+  color: #fdd835;
+}
+
+.resume .func .certifications ul li::before,
+.resume .func .certifications ul li::after {
+  content: "";
+  display: block;
+  position: absolute;
+}
+
+.resume .func .certifications ul li::before {
+  width: 7px;
+  height: 7px;
+  border: 3px solid #ffffff;
+  background: #ffb300;
+  border-radius: 50%;
+  left: 3px;
+  z-index: 1;
+}
+
+.resume .func .certifications ul li::after {
+  width: 3px;
+  height: 100%;
+  background: #ffffff;
+  left: 5px;
+  top: 0;
+}
+
+.resume .func .certifications ul li:first-of-type::before {
+  width: 10px;
+  height: 10px;
+  left: 1px;
+}
+
+.resume .func .certifications ul li:last-of-type {
+  padding-bottom: 3px;
+}
+
+.resume .func .certifications ul li:last-of-type::after {
+  border-radius: 1.5px;
+}
+
+.resume .func .certifications ul li span {
+  transition-duration: 0.3s;
+}
+
+.resume .base .about ul {
+  list-style-type: disc;
+  padding-left: 18px;
+  margin: 8px 0 0;
+}
+
+.resume .base .about ul li {
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.resume .func .about {
+  clear: both;
+  padding: 15px;
+  margin: 0 0 15px;
+  background: #23242b;
+}
+
+.resume .func .about ul {
+  list-style-type: disc;
+  padding-left: 18px;
+  margin: 8px 0 0;
+}
+
+.resume .func .about ul li {
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+/* Visible timeline lists in the left column */
+.resume .base .work ul,
+.resume .base .edu ul {
+  list-style: none;
+  margin: 0 0 0 15px;
+  padding: 0;
+}
+
+.resume .base .work ul li,
+.resume .base .edu ul li {
+  position: relative;
+  margin-left: 15px;
+  padding-left: 25px;
+  padding-bottom: 15px;
+}
+
+.resume .base .work ul li::before,
+.resume .base .work ul li::after,
+.resume .base .edu ul li::before,
+.resume .base .edu ul li::after {
+  content: "";
+  display: block;
+  position: absolute;
+}
+
+.resume .base .work ul li::before,
+.resume .base .edu ul li::before {
+  width: 7px;
+  height: 7px;
+  border: 3px solid #ffffff;
+  background: #ffb300;
+  border-radius: 50%;
+  left: 3px;
+  top: 2px;
+  z-index: 1;
+}
+
+.resume .base .work ul li::after,
+.resume .base .edu ul li::after {
+  width: 3px;
+  height: 100%;
+  background: #ffffff;
+  left: 5px;
+  top: 0;
+}
+
+.resume .base .work ul li:first-of-type::before,
+.resume .base .edu ul li:first-of-type::before {
+  width: 10px;
+  height: 10px;
+  left: 1px;
+}
+
+.resume .base .work ul li:last-of-type,
+.resume .base .edu ul li:last-of-type {
+  padding-bottom: 3px;
+}
+
+.resume .base .work ul li:last-of-type::after,
+.resume .base .edu ul li:last-of-type::after {
+  border-radius: 1.5px;
+}
+
+.resume .base .work small,
+.resume .base .edu small {
+  display: block;
+  opacity: 0.7;
 }
